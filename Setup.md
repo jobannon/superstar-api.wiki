@@ -1,6 +1,6 @@
 ## Set up the Repo
  - Git Clone this repo 
- - bundle install
+ - `bundle install`
  - `rails db:create`
  - `rails db:migrate`
  - `rails s`
